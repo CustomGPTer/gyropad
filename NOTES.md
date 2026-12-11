@@ -1,13 +1,12 @@
-## Torus GyroPad 1.0.4
+## Torus GyroPad 1.0.5
 
-A second full check, with these fixes:
+A third full check, with these fixes:
 
-- **Battery:** the connection button no longer redraws itself every frame once you're connected, and the pad no longer redraws every control as the phone moves.
-- **Arrange:** the bar can move to the bottom (arrow button), and opens away from the control you pick, so it never covers the Connect or gear buttons. The steering can't be removed by mistake, and buttons that only work over Bluetooth now say so.
-- **Bluetooth:** if the controller fails to start, Try again is right there.
-- **PC app:** switching between Xbox and PlayStation now takes effect straight away.
-- **Dashboard:** the settings preview clears when the game stops, and F1 22 is listed with the other supported games.
-- **Low power** now describes exactly what it does.
+- **Pinned app:** while GyroPad is pinned, Android blocks it from opening other screens, so Bluetooth settings, Make visible, tethering, sharing, importing and the website links did nothing. GyroPad now unpins itself first, and offers to pin again next time you connect.
+- **Shared styles are made safe:** a style from a file or QR picture always keeps Setup, Arrange, the mode switch, Connect and (in Racepad) the steering, with sizes, positions and settings kept in range. A damaged saved file can no longer lock you out of Setup.
+- **Shared and copied styles** no longer bring the other person's linked games with them, so a game only ever switches to one of your styles.
+- **Sliders** save when you let go, instead of writing to storage dozens of times a second while you drag.
+- **Privacy:** styles, settings and PC pairing are now also kept out of copying to a new phone, as the privacy policy says.
 
 Your styles and settings are kept when you update. GyroPad Desk for Windows is unchanged at 1.0.2.
 
