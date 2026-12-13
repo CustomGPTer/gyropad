@@ -12,11 +12,47 @@
 
 GyroPad turns your phone into a racing wheel with pedals under your thumbs, or a full gamepad with gyro aim. Gyroscope steering counts past a full turn, named styles save every layout and setting, and guarded buttons stop a stray thumb ending your race. It works over Bluetooth with nothing to install, or with the free GyroPad Desk app on Windows for rumble and a live dashboard. No adverts, account or tracking.
 
-- **Bluetooth, nothing to install:** works as a controller with Windows, Mac, Linux, Android TV, Google TV, Fire TV, Android tablets, Chromebooks and Steam Deck.
-- **GyroPad Desk for Windows (free):** Wi-Fi or USB, the lowest lag, Xbox or PlayStation controller, game rumble on your phone, a live dashboard and styles that switch for each game.
-- **Built not to slip:** Setup, Arrange and mode switching need a hold or a slide.
-- No account, no adverts, no tracking.
-- Android 10 or later. GyroPad Desk needs 64-bit Windows 10 or 11.
+### Racing wheel
+
+- **Gyroscope steering:** Quick and steady, counts past a full turn, and corrects itself against gravity so there is no drift.
+- **Full lock from 90° to 1080°:** A wrist flick or a real wheel, with an automatic steering curve or your own.
+- **Smoothing, backlash and speed limit:** Take the shake out, add slack like a real rack, and stop sudden flicks.
+- **Four pedals:** Throttle, brake, clutch and handbrake, each with a dead zone and a curve.
+- **Shifting three ways:** Gear buttons, edge paddles, or an H-pattern gate that works with any game.
+- **On-screen wheel:** For playing with the phone flat on a table.
+
+### Gamepad
+
+- **Two analogue sticks:** With a dead zone, sticks that start where you touch, and stick clicks.
+- **Gyro aim:** Turn and tilt the phone to aim, on top of the right stick.
+- **Turbo and latching buttons:** Set any button to repeat, or to stay pressed until you press it again.
+
+### Styles and layout
+
+- **Named styles:** Layout, colours, background, sensitivity and button mappings saved together.
+- **Arrange:** Drag with snapping and guide lines, swap, resize, change what any control sends, and add new ones.
+- **Share a style:** As a file or a QR picture a friend can import.
+- **Styles that switch for each game:** Link a game on your PC and its style switches in when it starts.
+
+### GyroPad Desk for Windows
+
+- **Every game sees a real controller:** Xbox or PlayStation, through the free ViGEmBus driver it installs.
+- **Lowest lag:** Over Wi-Fi or a USB cable, with the lag shown on your phone.
+- **Rumble on your phone:** Kerbs, crashes and wheelspin come through as feel.
+- **Live dashboard:** Speed, gear and shift lights from F1, Forza and Assetto Corsa.
+- **More than one phone:** Each phone is its own player.
+
+### Built not to slip
+
+- **Hold or slide:** Setup, Arrange, mode switching and disconnecting need a hold or a slide, so a stray thumb never ends your race.
+- **Lock:** Hides Setup and Arrange so only the driving controls are left.
+- **App pinning:** Offered when you connect, so a swipe can't close GyroPad.
+
+### For everyone
+
+- **Left-handed mode:** Mirrors every layout.
+- **Bigger buttons and colour-blind safe colours:** Easier to see and to hit.
+- **Low power:** Sends a little less often to save battery.
 
 ## Download the Torus GyroPad APK
 
