@@ -53,6 +53,7 @@ GyroPad turns your phone into a racing wheel with pedals under your thumbs, or a
 - **Left-handed mode:** Mirrors every layout.
 - **Bigger buttons and colour-blind safe colours:** Easier to see and to hit.
 - **Low power:** Sends a little less often to save battery.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Setup > Access.
 
 ## Download the Torus GyroPad APK
 
